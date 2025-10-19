@@ -1,0 +1,13 @@
+# Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+
+# VS Code
+.vscode/
+
+
+

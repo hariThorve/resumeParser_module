@@ -1,0 +1,7 @@
+python-docx
+PyPDF2
+pdfplumber
+opencv-python
+numpy
+pandas
+python-dotenv
