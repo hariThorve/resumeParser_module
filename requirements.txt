@@ -5,3 +5,13 @@ opencv-python
 numpy
 pandas
 python-dotenv
+
+# Web/API
+fastapi
+uvicorn[standard]
+python-multipart
+
+# LLM / Groq client
+langchain
+langchain-community
+groq
