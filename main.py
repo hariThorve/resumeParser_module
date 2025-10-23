@@ -55,6 +55,3 @@ async def details_from_resume(file_path: str):
         # return JSONResponse(content={"extracted_details": jsonParsedContent})
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
-
-if __name__ == "__main__":
-    uvicorn.run(app, host="localhost", port=8000)
